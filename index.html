@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit on mobile screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume of Abdul Moiz Muhammadi, AI and web developer from Karachi.">
+  <title>Abdul Moiz Muhammadi | Resume</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+  <!-- Top bar with menu -->
+  <header class="topbar">
+    <div class="top">
+      <a class="name" href="#about">Abdul Moiz Muhammadi</a>
+      <button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+    <div id="menu">
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#clients">Clients</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-button" type="button">Light mode</button>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <div>
+        <h1>I build <span class="color-text">AI projects</span>, websites and ads</h1>
+        <p class="intro">I am Abdul Moiz, a BS Computer Science student at Iqra University, Karachi. I make AI projects with Python, build websites for clients, and manage their Meta ads, designs and videos.</p>
+        <p class="buttons">
+          <a class="button" href="#projects">See my projects</a>
+          <a class="button plain" href="mailto:abmoizmuhammadi@gmail.com">Email me</a>
+        </p>
+      </div>
+      <!-- Screenshots of my own projects -->
+      <div class="screens">
+        <img class="screen one" src="folio.jpg" alt="Folio resume builder home page">
+        <img class="screen two" src="agencyflow.jpg" alt="AgencyFlow dashboard">
+        <img class="screen three" src="agentweather.jpg" alt="AgentWeather forecast page">
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <!-- script.js uses data-filter to show or hide the projects -->
+      <div class="filters">
+        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI</button>
+        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="filter" data-filter="network" aria-pressed="false">Networking</button>
+      </div>
+      <p id="count" aria-live="polite"></p>
+
+      <div class="project-list">
+        <article class="project big" data-category="ai">
+          <img src="agentweather.jpg" alt="Screenshot of AgentWeather" loading="lazy">
+          <h3>AgentWeather</h3>
+          <p>Predicts weather and air quality of Karachi for the next 24 hours. LangGraph agents make alerts and reports. Built for the 10Pearls SHINE internship.</p>
+          <p class="tools">Python, LangGraph, Streamlit</p>
+          <p class="links">
+            <a href="https://github.com/ABDULMOIZMUHAMMADI/AgentWeather" target="_blank" rel="noopener">Code</a>
+            <a href="https://agentweather-abdulmoizmuhammadi.streamlit.app/" target="_blank" rel="noopener">Live</a>
+          </p>
+        </article>
+
+        <article class="project big" data-category="ai">
+          <img src="booksense.jpg" alt="Screenshot of BookSense" loading="lazy">
+          <h3>BookSense</h3>
+          <p>Upload a book and ask questions about it. Works with textbooks, novels and scanned comics by using RAG and OCR.</p>
+          <p class="tools">FastAPI, LangChain, ChromaDB, JavaScript</p>
+          <p class="links">
+            <a href="https://github.com/ABDULMOIZMUHAMMADI/BookSense" target="_blank" rel="noopener">Code</a>
+            <a href="https://drive.google.com/file/d/1h3oLdC8CdANcpyzHC3B8Nthw9k_ooQgz/view" target="_blank" rel="noopener">Demo video</a>
+          </p>
+        </article>
+
+        <article class="project big" data-category="web">
+          <img src="folio.jpg" alt="Screenshot of Folio Resume Builder" loading="lazy">
+          <h3>Folio Resume Builder</h3>
+          <p>Build a CV with live preview and check its ATS score with Gemini AI.</p>
+          <p class="tools">React, Node.js, Express, Gemini AI</p>
+          <p class="links">
+            <a href="https://github.com/ABDULMOIZMUHAMMADI/Folio-resume-builder" target="_blank" rel="noopener">Code</a>
+            <a href="https://drive.google.com/file/d/1tYqW1Z-B9iAxXNDb_qUNFPUOaFyIJ6OP/view" target="_blank" rel="noopener">Demo video</a>
+          </p>
+        </article>
+
+        <article class="project big" data-category="web">
+          <img src="agencyflow.jpg" alt="Screenshot of AgencyFlow" loading="lazy">
+          <h3>AgencyFlow</h3>
+          <p>CRM and finance dashboard for marketing agencies. Manages clients, payments, expenses and tasks.</p>
+          <p class="tools">React, Node.js, MongoDB, Firebase</p>
+          <p class="links">
+            <a href="https://github.com/ABDULMOIZMUHAMMADI/AgencyFlow-CRM-and-finance-management" target="_blank" rel="noopener">Code</a>
+            <a href="https://agencyflow-moiz.ai.studio/" target="_blank" rel="noopener">Live</a>
+            <a href="https://drive.google.com/file/d/1yERndOUxlR21X4sOYiYIHRfEvjTHmkOL/view" target="_blank" rel="noopener">Demo video</a>
+          </p>
+        </article>
+
+        <article class="project" data-category="ai">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+          <h3>CyberGuard AI</h3>
+          <p>Final year project. An AI agent system that helps a security team check and understand security alerts.</p>
+          <p class="tools">AI Agents, React, Cyber Security</p>
+        </article>
+
+        <article class="project" data-category="ai">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 2-5 0 2 1 3 2 3 1-3 0-6 2-9z"/></svg>
+          <h3>Fire and Smoke Detection</h3>
+          <p>Finds fire and smoke in live camera, video or images, then plays an alarm and sends an email. Team project.</p>
+          <p class="tools">Python, YOLO, OpenCV, Streamlit</p>
+          <p class="links">
+            <a href="https://github.com/ABDULMOIZMUHAMMADI/Fire_Detection_System_YOLOv12" target="_blank" rel="noopener">Code</a>
+            <a href="https://drive.google.com/file/d/1h6D2wxvHZL2OGI8lCCfmRp4ajXUWV2xH/view" target="_blank" rel="noopener">Demo video</a>
+          </p>
+        </article>
+
+        <article class="project" data-category="ai">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M2 16h20v3H2z"/><path d="M10 8V5h4v3"/></svg>
+          <h3>Safety Helmet Detection</h3>
+          <p>Checks if workers are wearing a helmet. I trained YOLOv8 on a custom dataset and reached 94% precision.</p>
+          <p class="tools">Python, YOLOv8, OpenCV, Streamlit</p>
+        </article>
+
+        <article class="project" data-category="web">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>
+          <h3>Restaurant POS App</h3>
+          <p>Ordering and billing app for a restaurant client, with receipt printing.</p>
+          <p class="tools">React, FastAPI, Supabase</p>
+        </article>
+
+        <article class="project" data-category="network">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg>
+          <h3>IDS in Cisco Packet Tracer</h3>
+          <p>Network design with an intrusion detection system, made in Packet Tracer.</p>
+          <p class="tools">Cisco Packet Tracer, Networking</p>
+          <p class="links">
+            <a href="https://github.com/ABDULMOIZMUHAMMADI/IDS-Cisco-packet-tracer" target="_blank" rel="noopener">Code</a>
+            <a href="https://drive.google.com/file/d/1fERqqIPYnvtnu9GqW2MV2WvrtfBJMxVl/view" target="_blank" rel="noopener">Demo video</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skill-list">
+        <div class="skill">
+          <h3>AI and Machine Learning</h3>
+          <ul>
+            <li>Python</li>
+            <li>TensorFlow</li>
+            <li>PyTorch</li>
+            <li>Scikit-learn</li>
+            <li>YOLO</li>
+            <li>OpenCV</li>
+            <li>NLP</li>
+            <li>LangChain</li>
+            <li>LangGraph</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h3>Automation</h3>
+          <ul>
+            <li>n8n workflows</li>
+            <li>AI agents</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Bootstrap</li>
+            <li>React</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h3>Backend and Database</h3>
+          <ul>
+            <li>Node.js</li>
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>Flask</li>
+            <li>PostgreSQL</li>
+            <li>MongoDB</li>
+            <li>Supabase</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h3>Web Platforms</h3>
+          <ul>
+            <li>WordPress</li>
+            <li>Shopify</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h3>Digital Marketing</h3>
+          <ul>
+            <li>Meta Ads (Facebook and Instagram)</li>
+            <li>Audience targeting</li>
+            <li>WhatsApp leads</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h3>Design and Video</h3>
+          <ul>
+            <li>Canva</li>
+            <li>Basic video editing</li>
+            <li>AI videos for ads and social media</li>
+            <li>Google Flow</li>
+            <li>Higgsfield</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h3>Tools</h3>
+          <ul>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>Google Colab</li>
+            <li>Jupyter Notebook</li>
+            <li>Streamlit</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <div>
+          <h3>Artificial Intelligence Intern</h3>
+          <p class="place">Saylani Mass IT Training (SMIT), Karachi | Mar 2026 - May 2026</p>
+        </div>
+        <ul>
+          <li>Trained machine learning and deep learning models on real datasets.</li>
+          <li>Worked on data cleaning, feature engineering and model tuning.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div>
+          <h3>10Pearls SHINE Internship</h3>
+          <p class="place">Cohort 10</p>
+        </div>
+        <ul>
+          <li>Built AgentWeather, a 24 hour weather and air quality forecasting system.</li>
+          <li>Used LangGraph agents for alerts and reports, and deployed a live dashboard.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div>
+          <h3>Meta Ads and Social Media</h3>
+          <p class="place">Freelance client work</p>
+        </div>
+        <ul>
+          <li>Run Facebook and Instagram ads for RMJ Solutions, a visa consultancy in Karachi, to get leads on WhatsApp.</li>
+          <li>Set up campaigns, budget, location and audience targeting, and compare the cost per lead.</li>
+          <li>Design ad posts in Canva and make AI videos with Google Flow and Higgsfield.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div>
+          <h3>Web Development and Automation</h3>
+          <p class="place">Freelance client work</p>
+        </div>
+        <ul>
+          <li>Work on client websites with WordPress, Shopify and custom code.</li>
+          <li>Building a POS and billing app for a restaurant.</li>
+          <li>Make automation workflows with n8n.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="clients">
+      <h2>Client Work</h2>
+      <div class="columns">
+        <div class="panel">
+          <h3>Websites</h3>
+          <ul class="client-list">
+          <li><a href="https://snactiv.com/" target="_blank" rel="noopener">SNACTIV</a> <span>Shopify store</span></li>
+          <li><a href="https://badaxethrowing.com/" target="_blank" rel="noopener">Bad Axe Throwing</a> <span>WordPress website</span></li>
+          <li><a href="https://eruss.co.uk/" target="_blank" rel="noopener">eruss</a> <span>WordPress website, marketing agency</span></li>
+          <li><a href="https://almadinapk.com/" target="_blank" rel="noopener">Al Madina Enterprises</a> <span>WordPress website, IT company</span></li>
+          <li><a href="https://abruss.co.uk/" target="_blank" rel="noopener">Abruss</a> <span>Demolition company website</span></li>
+          <li><a href="https://semfionetworks.com/" target="_blank" rel="noopener">SemFio Networks</a> <span>Wi-Fi engineering company website</span></li>
+          <li><a href="https://www.360digimarketing.com/" target="_blank" rel="noopener">360 Digi Marketing</a> <span>Digital agency website</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Social media and design</h3>
+          <ul class="client-list">
+          <li><a href="https://www.facebook.com/kanchwala.store" target="_blank" rel="noopener">Kanchwala</a> <span>Online store</span></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61577600621000" target="_blank" rel="noopener">Nino Nest</a> <span>Kids clothing</span></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61588237779277" target="_blank" rel="noopener">The Beauty Lab</a> <span>Skincare brand</span></li>
+          <li><a href="https://www.facebook.com/MarvelPaintIndustries" target="_blank" rel="noopener">Marvel Paint Industries</a> <span>Paint company</span></li>
+          </ul>
+          <p>Also: Codex Station, ERP Wallet, Soft Accounts, RemoteServe Global and TaxFlexx.</p>
+          <p><a href="https://drive.google.com/drive/folders/1jn3Jy_mlogJVSQZHunHE1iu5ZXMfuIlz?usp=sharing" target="_blank" rel="noopener">See my graphic design portfolio</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education and Certifications</h2>
+      <div class="columns">
+        <div class="panel">
+          <h3>BS Computer Science</h3>
+          <p class="place">Iqra University, Karachi | 2023 - Present</p>
+        </div>
+        <div class="panel">
+          <h3>Certifications</h3>
+          <ul>
+            <li>AI and Data Science, Zaitoon Ashraf IT Park</li>
+            <li>Introduction to Claude Cowork, Anthropic Academy</li>
+            <li>Canva Essentials, Canva Design School</li>
+          </ul>
+          <h3>Achievements</h3>
+          <ul>
+            <li>Selected for 10Pearls SHINE Internship, Cohort 10</li>
+            <li>Completed BookSense for the Zenvyro Labs 7-Day Advanced RAG AI Challenge</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-box">
+      <h2>Have a project or a job for me?</h2>
+      <p class="email"><a href="mailto:abmoizmuhammadi@gmail.com">abmoizmuhammadi@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/ABDULMOIZMUHAMMADI" target="_blank" rel="noopener">ABDULMOIZMUHAMMADI</a></p>
+      <p>Location: Karachi, Pakistan</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
